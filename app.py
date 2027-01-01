@@ -8,13 +8,25 @@ from engine import (ROOT, DEFAULT_URL, FORMATS, PERSONAS, load_briefs, customize
 
 st.set_page_config(page_title="Creative Studio · Bella&Bona",page_icon="🍋",layout="wide")
 st.markdown("""<style>
-.stApp{background:#FAF8EF;color:#163E30}.block-container{max-width:1280px;padding-top:2rem;padding-bottom:3rem}
-[data-testid="stHeader"]{background:#FAF8EF}
-[data-testid="stVerticalBlockBorderWrapper"]{background:#fff;border-radius:20px;border-color:#dbe1d5}
-.stButton>button[kind="primary"],.stDownloadButton>button{background:#FFCA56;color:#163E30;border:none;font-weight:700;border-radius:11px}
-.stButton>button[kind="primary"]:hover,.stDownloadButton>button:hover{background:#ffd878;color:#163E30}
-h1,h2,h3{color:#163E30} .hero h1{font-family:Georgia,serif;font-size:clamp(2.5rem,5vw,4.4rem);line-height:1.04;letter-spacing:-.04em;margin:.4rem 0}.hero p{color:#53675d;max-width:650px;font-size:1.05rem}.hero{padding:1rem 0 1.4rem;border-bottom:1px solid #d5dacd;margin-bottom:1rem}
+.stApp{background:radial-gradient(circle at 95% 0%,#ffe3a8 0,transparent 32rem),radial-gradient(circle at 0% 35%,#dcefe0 0,transparent 30rem),#FAF8EF;color:#163E30}
+.block-container{max-width:1280px;padding-top:4rem;padding-bottom:3rem}
+[data-testid="stHeader"]{background:transparent}
+h1,h2,h3{color:#163E30;font-family:Georgia,serif!important}
+.stApp p,.stApp label{color:#163E30}
 .brand{font-family:Georgia,serif;font-size:1.6rem;font-weight:bold}.brand em{color:#d84921}
+.hero{padding:2rem 2.2rem;margin:.8rem 0 1.4rem;background:#fff;border:1px solid #e3e6da;border-radius:28px;box-shadow:0 22px 45px -30px rgba(22,62,48,.45)}
+.hero small{background:#e3efe5;border-radius:99px;padding:.3rem .8rem;font-weight:700}
+.hero h1{font-size:clamp(2.5rem,5vw,4.4rem);line-height:1.04;letter-spacing:-.04em;margin:.8rem 0}
+.hero p{color:#53675d;max-width:650px;font-size:1.08rem}
+.stTabs button[role="tab"]{font-weight:700;padding-left:.8rem;padding-right:.8rem}
+.stTabs button[aria-selected="true"]{background:#163E30;border-radius:12px 12px 0 0}
+.stTabs button[aria-selected="true"] p{color:#fff}
+[data-testid="stVerticalBlockBorderWrapper"]{background:#fff;border-radius:22px;border-color:#dbe1d5;box-shadow:0 18px 36px -28px rgba(22,62,48,.5)}
+[data-testid="stMetric"]{background:#eef5ed;border-radius:16px;padding:.9rem 1.1rem}
+[data-testid="stImage"] img,.stApp video{border-radius:16px}
+[data-testid="stBaseButton-primary"],.stDownloadButton button{background:#FFCA56!important;color:#163E30!important;border:none!important;border-radius:99px!important;font-weight:700;box-shadow:0 8px 18px -10px rgba(180,120,0,.8)}
+[data-testid="stBaseButton-primary"]:hover,.stDownloadButton button:hover{filter:brightness(1.06)}
+[data-testid="stBaseButton-primary"]:disabled{opacity:.45}
 </style>""",unsafe_allow_html=True)
 
 SAMPLE=ROOT/"sample_campaign"
