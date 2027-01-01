@@ -1,4 +1,3 @@
-"""Streamlit UI for the Bella&Bona creative case-study engine."""
 from __future__ import annotations
 import csv, io, json, shutil, tempfile, uuid
 from pathlib import Path
